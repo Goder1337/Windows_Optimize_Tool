@@ -1,0 +1,25 @@
+# Build outputs
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+
+# Visual Studio generated files
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+ipch/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+~$*
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
